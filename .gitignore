@@ -1,0 +1,9 @@
+# rahasia
+config/config.php
+
+# data dan log
+storage/*
+!storage/.gitkeep
+
+# sampah macOS
+.DS_Store
