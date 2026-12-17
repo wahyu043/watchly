@@ -13,6 +13,7 @@ $up     = count(array_filter($active, fn($d) => !$d['is_down'] && $d['last_check
     <meta http-equiv="refresh" content="60">
     <title>Dashboard · Watchly</title>
     <link rel="stylesheet" href="assets/app.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 
 <body class="min-h-screen bg-slate-900 text-slate-200">

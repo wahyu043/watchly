@@ -7,6 +7,7 @@
     <meta name="robots" content="noindex">
     <title>Masuk · Watchly</title>
     <link rel="stylesheet" href="assets/app.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 
 <body class="min-h-screen grid place-items-center bg-slate-900 text-slate-200">

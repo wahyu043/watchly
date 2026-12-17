@@ -5,8 +5,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Watchly · Pemantau status website</title>
-    <meta name="description" content="Watchly memantau status website dan mengirim notifikasi Telegram saat ada gangguan.">
+    <link rel="canonical" href="https://watchly.wahyumahmudi.com/">
     <link rel="stylesheet" href="assets/app.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta name="description" content="Watchly memantau status website dan mengirim notifikasi Telegram saat ada gangguan.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Watchly · Pemantau status website">
+    <meta property="og:url" content="https://watchly.wahyumahmudi.com/">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://watchly.wahyumahmudi.com/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="min-h-screen grid place-items-center bg-slate-900 text-slate-200">

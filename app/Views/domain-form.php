@@ -8,6 +8,7 @@
     <meta name="robots" content="noindex">
     <title>Domain · Watchly</title>
     <link rel="stylesheet" href="assets/app.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 
 <body class="min-h-screen bg-slate-900 text-slate-200">
