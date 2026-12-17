@@ -1,5 +1,6 @@
 # rahasia
 config/config.php
+storage/login_*.json
 
 # data dan log
 storage/*
@@ -7,3 +8,5 @@ storage/*
 
 # sampah macOS
 .DS_Store
+
+node_modules/
