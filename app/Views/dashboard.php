@@ -22,7 +22,7 @@ $up     = count(array_filter($active, fn($d) => !$d['is_down'] && $d['last_check
             <h1 class="text-2xl font-bold">Watchly</h1>
             <form method="post" action="?page=logout">
                 <input type="hidden" name="csrf" value="<?= htmlspecialchars(Auth::csrfToken()) ?>">
-                <button class="cursor-pointer rounded-lg border border-slate-700 px-3 py-1.5 text-sm hover:bg-slate-800">Keluar</button>
+                <button class="cursor-pointer rounded-lg bg-red-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-red-700">Keluar</button>
             </form>
         </header>
 
