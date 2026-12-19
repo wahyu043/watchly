@@ -84,7 +84,8 @@ if ($page === 'domain' || $page === 'domain-delete') {
         $data = [
             'name'      => trim((string) ($_POST['name'] ?? '')),
             'url'       => trim((string) ($_POST['url'] ?? '')),
-            'category'  => ($_POST['category'] ?? '') === 'pribadi' ? 'pribadi' : 'kantor',
+            'category'  => in_array($_POST['category'] ?? '', ['kantor', 'pribadi', 'klien', 'tools'], true)
+                ? $_POST['category'] : 'kantor',
             'is_active' => isset($_POST['is_active']) ? 1 : 0,
         ];
 

@@ -21,7 +21,7 @@
             <input name="name" value="<?= htmlspecialchars($data['name']) ?>" placeholder="Nama" required class="<?= $input ?>">
             <input name="url" type="url" value="<?= htmlspecialchars($data['url']) ?>" placeholder="https://..." required class="<?= $input ?>">
             <select name="category" class="<?= $input ?>">
-                <?php foreach (['kantor', 'pribadi'] as $c): ?>
+                <?php foreach (['kantor', 'pribadi', 'klien', 'tools'] as $c): ?>
                     <option value="<?= $c ?>" <?= $data['category'] === $c ? 'selected' : '' ?>><?= $c ?></option>
                 <?php endforeach; ?>
             </select>

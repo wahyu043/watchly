@@ -2,7 +2,7 @@ CREATE TABLE domains (
     id               INTEGER PRIMARY KEY,
     name             TEXT    NOT NULL,
     url              TEXT    NOT NULL UNIQUE,
-    category         TEXT    NOT NULL CHECK (category IN ('kantor', 'pribadi')),
+    category         TEXT    NOT NULL CHECK (category IN ('kantor', 'pribadi', 'klien', 'tools')),
     is_active        INTEGER NOT NULL DEFAULT 1,
     last_http_code   INTEGER,
     last_response_ms INTEGER,
